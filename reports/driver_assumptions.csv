@@ -1,0 +1,4 @@
+scenario,new_customers_per_q,churn_rate_q_pct,arpu_growth_q_pct,opex_growth_q_pct
+Downside,180,4.5,0.5,2.5
+Base,280,3.2,1.5,1.8
+Upside,360,2.4,2.5,1.2
